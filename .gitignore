@@ -1,0 +1,60 @@
+# Node modules
+node_modules/
+
+# Python virtual environments
+venv/
+.env/
+.venv/
+signal/Lib/
+signal/Include/
+signal/Scripts/
+signal/bin/
+
+# Environment and secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.db
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode and IDE settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Log files
+*.log
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Windows system files
+Desktop.ini
+$RECYCLE.BIN/
+
+# Test and coverage outputs
+coverage/
+*.cover
+*.coverage
+*.cov
+*.egg-info/
+
+# Misc
+*.bak
+*.swp
+*.tmp
